@@ -1,0 +1,174 @@
+:root {
+  /* ==========================================================================
+     COLORS - BRAND
+     ========================================================================== */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-active: #1e40af;
+
+  --color-secondary: #f1f5f9;
+  --color-secondary-hover: #e2e8f0;
+  --color-secondary-active: #cbd5e1;
+
+  /* ==========================================================================
+     COLORS - STATUS / FEEDBACK
+     ========================================================================== */
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+
+  --color-success: #16a34a;
+  --color-success-hover: #15803d;
+
+  --color-warning: #ca8a04;
+  --color-warning-hover: #a16207;
+
+  --color-info: #0ea5e9;
+  --color-info-hover: #0284c7;
+
+  /* ==========================================================================
+     COLORS - NEUTRAL / GRAYSCALE
+     ========================================================================== */
+  --color-gray-50: #f8fafc;
+  --color-gray-100: #f1f5f9;
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748b;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1e293b;
+  --color-gray-900: #0f172a;
+
+  /* ==========================================================================
+     COLORS - TEXT
+     ========================================================================== */
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-500);
+  --color-text-disabled: var(--color-gray-300);
+  --color-text-inverse: #ffffff;
+  --color-text-link: var(--color-primary);
+
+  /* ==========================================================================
+     COLORS - BACKGROUND
+     ========================================================================== */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: var(--color-gray-50);
+  --color-bg-elevated: #ffffff;
+  --color-bg-disabled: var(--color-gray-100);
+  --color-bg-overlay: rgba(15, 23, 42, 0.5);
+
+  /* ==========================================================================
+     COLORS - BORDER
+     ========================================================================== */
+  --color-border: var(--color-gray-300);
+  --color-border-light: var(--color-gray-200);
+  --color-border-focus: var(--color-primary);
+  --color-border-danger: var(--color-danger);
+
+  /* ==========================================================================
+     SPACING SCALE (base unit: 4px)
+     ========================================================================== */
+  --space-1: 4px; /* icon-to-text gaps, tight spacing */
+  --space-2: 8px; /* compact button padding */
+  --space-3: 12px; /* input field padding */
+  --space-4: 16px; /* default spacing, most common value */
+  --space-5: 20px; /* medium section spacing */
+  --space-6: 24px; /* spacing between form groups / cards */
+  --space-8: 32px; /* spacing between major sections */
+  --space-10: 40px; /* large section gaps */
+  --space-12: 48px; /* page-level spacing */
+  --space-16: 64px; /* hero sections, big vertical gaps */
+
+  /* ==========================================================================
+     TYPOGRAPHY - FONT FAMILY
+     ========================================================================== */
+  --font-family-base: "Inter", system-ui, -apple-system, sans-serif;
+  --font-family-mono: "Fira Code", "Courier New", monospace;
+
+  /* ==========================================================================
+     TYPOGRAPHY - FONT SIZE
+     ========================================================================== */
+  --font-size-xs: 1.2rem; /* tiny labels, badges */
+  --font-size-sm: 1.4rem; /* helper text, captions */
+  --font-size-md: 1.6rem; /* default body text */
+  --font-size-lg: 1.8rem; /* subheadings */
+  --font-size-xl: 2.4rem; /* section headings */
+  --font-size-2xl: 3.2rem; /* page titles */
+  --font-size-3xl: 4.0rem; /* hero titles */
+
+  /* ==========================================================================
+     TYPOGRAPHY - FONT WEIGHT
+     ========================================================================== */
+  --font-weight-regular: 400; /* normal body text */
+  --font-weight-medium: 500; /* labels, button text, slight emphasis */
+  --font-weight-semibold: 600; /* subheadings */
+  --font-weight-bold: 700; /* headings, strong emphasis */
+
+  /* ==========================================================================
+     TYPOGRAPHY - LINE HEIGHT
+     ========================================================================== */
+  --line-height-tight: 1.2; /* headings */
+  --line-height-normal: 1.5; /* body paragraphs */
+  --line-height-loose: 1.8; /* long-form article text */
+
+  /* ==========================================================================
+     BORDER RADIUS
+     ========================================================================== */
+  --radius-sm: 4px; /* badges, tags, checkboxes */
+  --radius-md: 6px; /* buttons, inputs, cards (default) */
+  --radius-lg: 10px; /* modals, large cards */
+  --radius-xl: 16px; /* large containers, hero cards */
+  --radius-full: 9999px; /* avatars, pill-shaped buttons */
+
+  /* ==========================================================================
+     SHADOWS (ELEVATION)
+     ========================================================================== */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05); /* cards resting on the page */
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1); /* dropdowns, popovers */
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.15); /* modals, dialogs */
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.2); /* large floating panels */
+
+  /* ==========================================================================
+     TRANSITIONS
+     ========================================================================== */
+  --transition-fast: 0.15s ease; /* hover states, button color change */
+  --transition-normal: 0.25s ease; /* dropdown open/close, tooltip appearance */
+  --transition-slow: 0.4s ease; /* modal fade-in, page transitions */
+
+  /* ==========================================================================
+     Z-INDEX SCALE (stacking order)
+     ========================================================================== */
+  --z-dropdown: 100; /* dropdown menus */
+  --z-sticky: 200; /* sticky headers / navbars */
+  --z-modal-backdrop: 300; /* dark overlay behind a modal */
+  --z-modal: 310; /* the modal box itself */
+  --z-toast: 400; /* notification popups */
+  --z-tooltip: 500; /* tooltips - always on top */
+
+  /* ==========================================================================
+     BREAKPOINTS (for reference - use in JS/media query logic, not directly as var())
+     ========================================================================== */
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+/* ==========================================================================
+   DARK THEME OVERRIDES (optional - activate by adding data-theme="dark" to <html>)
+   ========================================================================== */
+[data-theme="dark"] {
+  --color-bg-primary: #0f172a;
+  --color-bg-secondary: #1e293b;
+  --color-bg-elevated: #1e293b;
+  --color-bg-disabled: #334155;
+
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-text-disabled: #475569;
+
+  --color-border: #334155;
+  --color-border-light: #1e293b;
+}
